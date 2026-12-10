@@ -200,7 +200,8 @@ async function translateText(spec, config, signal) {
 }
 
 // translator/src/storage.ts
-import { appendPluginRecord, pluginRecordOf, SessionSeq } from "@deepseek-ai/dsh-session";
+import { appendPluginRecord, pluginRecordOf } from "@deepseek-ai/dsh-session-store";
+import { SessionSeq } from "@deepseek-ai/dsh-session";
 import { SessionPersistenceNotFoundError } from "@deepseek-ai/dsh-session-persistence";
 import { deepEqualJson, deepFreeze } from "@deepseek-ai/dsh-util-values";
 function required() {
